@@ -13,7 +13,7 @@ export function Hero() {
     <section id="home" aria-labelledby="hero-heading" className="scroll-mt-14 pb-16 pt-16 md:pb-24 md:pt-28">
       <div className="mx-auto grid max-w-content gap-14 px-6 lg:grid-cols-[1fr_19rem] lg:gap-20">
         <div>
-          <p className="text-[15px] text-muted">{profile.name}, software developer</p>
+          <p className="text-[15px] text-muted">{profile.name}, Software developer</p>
           <h1 id="hero-heading" className="mt-4 max-w-[22ch] text-[2.25rem] font-semibold leading-[1.12] tracking-[-0.025em] md:text-[3rem]">
             Building scalable web applications, one problem at a time.
           </h1>
@@ -24,9 +24,17 @@ export function Hero() {
             <a href="#projects" className="inline-flex items-center gap-2 rounded-md bg-accent px-4 py-2.5 text-[15px] font-medium text-white transition-colors hover:bg-accent-dark">
               View projects <ArrowDown size={15} aria-hidden />
             </a>
-            <a href={profile.resume} download className="inline-flex items-center gap-2 rounded-md border border-line bg-white px-4 py-2.5 text-[15px] font-medium transition-colors hover:border-ink/30">
-              <Download size={15} aria-hidden /> Download resume
+
+            <a
+              href="https://drive.google.com/file/d/1RQ3PKhlH4JePdz9C4lRoIWKMHyAAOry3/view?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-md border border-line bg-white px-4 py-2.5 text-[15px] font-medium transition-colors hover:border-ink/30"
+            >
+              <Download size={15} aria-hidden />
+              View / Download Resume
             </a>
+
           </div>
           <div className="mt-8 flex gap-5 text-[15px] text-muted">
             <a href={profile.github} className="inline-flex items-center gap-2 transition-colors hover:text-ink"><Github size={16} aria-hidden /> GitHub</a>

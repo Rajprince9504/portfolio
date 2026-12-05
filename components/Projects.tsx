@@ -10,10 +10,10 @@ export function Projects() {
           <h3 className="text-[1.5rem] font-semibold leading-tight tracking-[-0.02em] md:text-[1.75rem]">{project.title}</h3>
           <p className="mt-3 max-w-prose text-muted">{project.summary}</p>
           <div className="mt-6 flex flex-wrap gap-3 text-[15px] font-medium">
-            <a href={project.github} className="inline-flex items-center gap-2 rounded-md bg-ink px-3.5 py-2 text-white transition-colors hover:bg-black">
+            <a href="https://github.com/Rajprince9504/Turismo-AI-Powered-Travel-Planning" className="inline-flex items-center gap-2 rounded-md bg-ink px-3.5 py-2 text-white transition-colors hover:bg-black">
               <Github size={15} aria-hidden /> Source code
             </a>
-            <a href={project.demo} className="inline-flex items-center gap-2 rounded-md border border-line px-3.5 py-2 transition-colors hover:border-ink/30">
+            <a href="https://turismo-ai.vercel.app/" className="inline-flex items-center gap-2 rounded-md border border-line px-3.5 py-2 transition-colors hover:border-ink/30">
               <ExternalLink size={15} aria-hidden /> Live demo
             </a>
           </div>

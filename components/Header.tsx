@@ -25,9 +25,15 @@ export function Header() {
           {nav.map((n) => (
             <a key={n.href} href={n.href} className="text-[14px] text-muted transition-colors hover:text-ink">{n.label}</a>
           ))}
-          <a href={profile.resume} download className="inline-flex items-center gap-1.5 rounded-md border border-line bg-white px-3 py-1.5 text-[14px] font-medium transition-colors hover:border-ink/30">
-            <Download size={14} aria-hidden /> Resume
-          </a>
+            <a
+              href="https://drive.google.com/file/d/1RQ3PKhlH4JePdz9C4lRoIWKMHyAAOry3/view?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-md border border-line bg-white px-3 py-1.5 text-[14px] font-medium transition-colors hover:border-ink/30"
+            >
+              <Download size={14} aria-hidden />
+              Resume
+            </a>
         </nav>
 
         <button

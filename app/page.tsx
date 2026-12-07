@@ -1,6 +1,5 @@
 import { About } from "@/components/About";
 import { Contact } from "@/components/Contact";
-import { Experience } from "@/components/Experience";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
@@ -14,9 +13,10 @@ export default function Home() {
     "@context": "https://schema.org",
     "@type": "Person",
     name: profile.name,
-    jobTitle: "Software Developer",
+    jobTitle: "Full-Stack Software Developer",
     sameAs: [profile.github, profile.linkedin],
   };
+
   return (
     <>
       <Header />
@@ -26,11 +26,13 @@ export default function Home() {
         <Skills />
         <Projects />
         <ProblemSolving />
-        <Experience />
         <Contact />
       </main>
       <Footer />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
     </>
   );
 }

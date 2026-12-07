@@ -1,55 +1,94 @@
-import { ArrowDown, Download, Github, Linkedin } from "lucide-react";
+import { ArrowRight, Download, Github, Linkedin } from "lucide-react";
 import { profile } from "@/lib/data";
 
 const facts = [
-  ["Education", "B.Tech, Computer Science and Engineering"],
-  ["Focus", "Scalable web applications"],
-  ["Core stack", "React, Next.js, Node.js, MongoDB"],
-  ["Languages", "Java, C, TypeScript"],
+  { label: "Education", value: "B.Tech, Computer Science & Engineering" },
+  { label: "Focus", value: "Full-Stack Web Apps & AI Workflows" },
+  { label: "Core Stack", value: "React, Next.js, Node.js, MongoDB" },
+  { label: "Languages", value: "Java, C, TypeScript" },
 ];
 
 export function Hero() {
   return (
-    <section id="home" aria-labelledby="hero-heading" className="scroll-mt-14 pb-16 pt-16 md:pb-24 md:pt-28">
-      <div className="mx-auto grid max-w-content gap-14 px-6 lg:grid-cols-[1fr_19rem] lg:gap-20">
-        <div>
-          <p className="text-[15px] text-muted">{profile.name}, Software developer</p>
-          <h1 id="hero-heading" className="mt-4 max-w-[22ch] text-[2.25rem] font-semibold leading-[1.12] tracking-[-0.025em] md:text-[3rem]">
-            Building scalable web applications, one problem at a time.
-          </h1>
-          <p className="mt-6 max-w-prose text-muted">
-            I work across the stack with React, Next.js, Node.js and MongoDB. I care about solid fundamentals: clear data flow, honest interfaces and code that stays easy to change.
-          </p>
-          <div className="mt-9 flex flex-wrap items-center gap-3">
-            <a href="#projects" className="inline-flex items-center gap-2 rounded-md bg-accent px-4 py-2.5 text-[15px] font-medium text-white transition-colors hover:bg-accent-dark">
-              View projects <ArrowDown size={15} aria-hidden />
-            </a>
-
-            <a
-              href="https://drive.google.com/file/d/1RQ3PKhlH4JePdz9C4lRoIWKMHyAAOry3/view?usp=sharing"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-md border border-line bg-white px-4 py-2.5 text-[15px] font-medium transition-colors hover:border-ink/30"
-            >
-              <Download size={15} aria-hidden />
-              View / Download Resume
-            </a>
-
-          </div>
-          <div className="mt-8 flex gap-5 text-[15px] text-muted">
-            <a href={profile.github} className="inline-flex items-center gap-2 transition-colors hover:text-ink"><Github size={16} aria-hidden /> GitHub</a>
-            <a href={profile.linkedin} className="inline-flex items-center gap-2 transition-colors hover:text-ink"><Linkedin size={16} aria-hidden /> LinkedIn</a>
-          </div>
+    <section id="home" aria-labelledby="hero-heading" className="scroll-mt-24 pt-12 pb-16 md:pt-20 md:pb-24">
+      <div className="mx-auto max-w-6xl px-6">
+        <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1 text-xs font-medium text-emerald-300">
+          <span className="h-2 w-2 rounded-full bg-emerald-400" />
+          Open to Software Developer roles
         </div>
 
-        <dl className="self-end border-t border-line text-[15px]">
-          {facts.map(([k, v]) => (
-            <div key={k} className="grid grid-cols-[6rem_1fr] gap-3 border-b border-line py-3">
-              <dt className="text-muted">{k}</dt>
-              <dd>{v}</dd>
+        <div className="mt-6 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start">
+          <div className="lg:col-span-8">
+            <p className="text-sm font-medium text-slate-400">
+              {profile.name} &middot; Full-Stack Software Developer
+            </p>
+            <h1
+              id="hero-heading"
+              className="mt-3 text-4xl font-semibold leading-[1.12] tracking-tight sm:text-5xl md:text-6xl"
+            >
+              I build practical web apps with clear interfaces and reliable backends.
+            </h1>
+            <p className="mt-6 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+              I work across React, Next.js, Node.js, and MongoDB—turning ideas into working products,
+              like an AI-powered travel planner that connects place recommendations, geocoding, and
+              drivable routes in one flow.
+            </p>
+
+            <div className="mt-8 flex flex-wrap items-center gap-3">
+              <a
+                href="#projects"
+                className="inline-flex items-center gap-2 rounded-lg bg-emerald-500 px-5 py-2.5 text-sm font-medium text-slate-950 transition-colors hover:bg-emerald-400"
+              >
+                View projects
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </a>
+              <a
+                href={profile.resume}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-lg border border-slate-700 bg-slate-900/70 px-5 py-2.5 text-sm font-medium text-slate-100 transition-colors hover:border-slate-500 hover:bg-slate-800"
+              >
+                <Download className="h-4 w-4" aria-hidden="true" />
+                View / Download Resume
+              </a>
             </div>
-          ))}
-        </dl>
+
+            <div className="mt-8 flex flex-wrap items-center gap-5 text-sm text-slate-400">
+              <a
+                href={profile.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 transition-colors hover:text-white"
+              >
+                <Github className="h-4 w-4" aria-hidden="true" />
+                <span>GitHub</span>
+              </a>
+              <a
+                href={profile.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 transition-colors hover:text-white"
+              >
+                <Linkedin className="h-4 w-4" aria-hidden="true" />
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <aside className="lg:col-span-4 rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+            <p className="text-xs font-semibold uppercase tracking-wider text-emerald-400">
+              Quick Snapshot
+            </p>
+            <dl className="mt-4 divide-y divide-slate-800">
+              {facts.map((item) => (
+                <div key={item.label} className="py-3 first:pt-0 last:pb-0">
+                  <dt className="text-xs text-slate-400">{item.label}</dt>
+                  <dd className="mt-1 text-sm font-medium text-slate-100">{item.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </aside>
+        </div>
       </div>
     </section>
   );

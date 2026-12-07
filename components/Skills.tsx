@@ -4,20 +4,28 @@ import { Section } from "./Section";
 export function Skills() {
   return (
     <Section id="skills" title="Technical skills">
-      <dl className="border-t border-line">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {skills.map((s) => (
-          <div key={s.group} className="grid gap-2 border-b border-line py-5 sm:grid-cols-[12rem_1fr] sm:gap-8">
-            <dt className="text-[15px] text-muted">{s.group}</dt>
-            <dd>
-              <ul className="flex flex-wrap gap-2">
-                {s.items.map((i) => (
-                  <li key={i} className="rounded-md border border-line bg-white px-2.5 py-1 text-[15px]">{i}</li>
-                ))}
-              </ul>
-            </dd>
+          <div
+            key={s.group}
+            className="rounded-2xl border border-slate-800 bg-slate-900/60 p-5"
+          >
+            <h3 className="text-sm font-semibold text-emerald-400">
+              {s.group}
+            </h3>
+            <ul className="mt-3.5 flex flex-wrap gap-2">
+              {s.items.map((item) => (
+                <li
+                  key={item}
+                  className="rounded-lg border border-slate-700/80 bg-slate-950/70 px-3 py-1 text-xs font-medium text-slate-200 sm:text-sm"
+                >
+                  {item}
+                </li>
+              ))}
+            </ul>
           </div>
         ))}
-      </dl>
+      </div>
     </Section>
   );
 }

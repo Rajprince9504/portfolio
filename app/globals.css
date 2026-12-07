@@ -3,14 +3,36 @@
 @tailwind utilities;
 
 @layer base {
-  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-  body { @apply bg-paper font-sans text-[1.0625rem] leading-[1.65] text-ink antialiased; font-feature-settings: "cv11", "ss03"; }
-  ::selection { background: #cfe0d5; }
-  :focus-visible { @apply outline outline-2 outline-offset-2 outline-accent; }
-  h1, h2, h3 { text-wrap: balance; }
-  p { text-wrap: pretty; }
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-[#0b0f17] text-slate-100 font-sans text-[1.02rem] leading-[1.65] antialiased selection:bg-emerald-500/25 selection:text-emerald-200;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  :focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-emerald-400;
+  }
+
+  h1, h2, h3, h4 {
+    @apply text-white tracking-tight text-balance;
+  }
+
+  p {
+    @apply text-slate-300 text-pretty;
+  }
 }
+
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
 }

@@ -1,15 +1,11 @@
-/**
- * All editable content lives here.
- * Anything in [square brackets] or pointing at "your-username" is a placeholder.
- */
 export const profile = {
   name: "Prince Raj",
   email: "eprinceraj7695@gmail.com",
   github: "https://github.com/Rajprince9504",
   linkedin: "https://www.linkedin.com/in/prince-raj-11a97b214/",
-  leetcode: "https://leetcode.com/u/your-username",
+  leetcode: "https://leetcode.com/u/Rajprince9504/",
   resume: "/resume.pdf",
-  siteUrl: "https://your-domain.example",
+  siteUrl: "https://rajprinc3.netlify.app",
 };
 
 export const nav = [
@@ -17,12 +13,11 @@ export const nav = [
   { href: "#about", label: "About" },
   { href: "#skills", label: "Skills" },
   { href: "#projects", label: "Projects" },
-  { href: "#experience", label: "Experience" },
   { href: "#contact", label: "Contact" },
 ];
 
 export const skills = [
-  { group: "Programming languages", items: ["Java", "C"] },
+  { group: "Programming languages", items: ["Java", "C", "JavaScript", "TypeScript"] },
   { group: "Frontend development", items: ["HTML5", "CSS3", "JavaScript", "TypeScript", "React.js", "Next.js"] },
   { group: "Backend development", items: ["Node.js", "Express.js"] },
   { group: "Databases", items: ["MongoDB", "SQL"] },
@@ -32,26 +27,50 @@ export const skills = [
 export const project = {
   title: "AI-powered travel recommendation system",
   summary:
-    "A web application that turns a traveller's request into place recommendations and a drivable route, combining a language model, geocoding and a routing engine.",
+    "A web application that turns a traveller's plain-text trip idea into place suggestions, map coordinates, and a drivable route in one place.",
   problem:
-    "[Edit to match your project] Planning a trip usually means moving between a search engine, a map and a routing tool. This project brings recommendations, locations and routes into one flow.",
-  github: "https://github.com/your-username/your-repo",
-  demo: "https://your-demo.example",
+    "Planning a multi-stop trip usually means jumping between search results, maps, and route planners. This project brings place ideas, coordinates, and routing into a single flow.",
+  github: "https://github.com/Rajprince9504",
+  demo: "https://rajprinc3.netlify.app",
   flow: [
-    { step: "Validate the request", tool: "Zod", detail: "Inputs and API payloads are checked against schemas before use." },
-    { step: "Recommend places", tool: "Mistral AI", detail: "The model suggests places that fit the traveller's request." },
-    { step: "Resolve locations", tool: "Nominatim", detail: "Place names are geocoded into coordinates." },
-    { step: "Build the route", tool: "OSRM", detail: "The routing engine connects the chosen stops." },
-    { step: "Store and serve", tool: "MongoDB", detail: "Application data is persisted; the client fetches it with TanStack Query." },
+    {
+      step: "Validate the request",
+      tools: "Zod",
+      detail: "Incoming requests and payloads are checked against schemas before processing.",
+    },
+    {
+      step: "Recommend places",
+      tools: "Mistral AI",
+      detail: "Generates place suggestions tailored to the user's trip prompt.",
+    },
+    {
+      step: "Resolve locations",
+      tools: "Nominatim",
+      detail: "Converts place names into geographic coordinates.",
+    },
+    {
+      step: "Build the route",
+      tools: "OSRM",
+      detail: "Calculates a drivable route connecting the selected stops.",
+    },
+    {
+      step: "Store and serve",
+      tools: "MongoDB",
+      detail: "Saves trip data and serves it cleanly on the client with TanStack Query.",
+    },
   ],
   features: [
-    "AI-generated travel recommendations",
-    "Geocoding of place names to map coordinates",
-    "Route calculation between selected stops",
+    "Prompt-based travel place suggestions",
+    "Geocoding of place names into map coordinates",
+    "Drivable route calculation across selected stops",
     "Schema-validated inputs and responses",
-    "Cached, declarative data fetching on the client",
+    "Cached client data fetching for smoother navigation",
   ],
   stack: ["Mistral AI", "OSRM", "Nominatim", "TanStack Query", "Zod", "MongoDB"],
 };
 
-export const leetcode = { solved: "50+" };
+export const leetcode = {
+  count: "500+",
+  summary:
+    "Regular practice with data structures and algorithms, focusing on edge cases, clean logic, and time complexity before writing code.",
+};

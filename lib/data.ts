@@ -4,7 +4,7 @@ export const profile = {
   github: "https://github.com/Rajprince9504",
   linkedin: "https://www.linkedin.com/in/prince-raj-11a97b214/",
   leetcode: "https://leetcode.com/u/Rajprince9504/",
-resume: "https://drive.google.com/file/d/1_dwwxAn5rcfkLJ1lGDD7CIUvzAkip7m0E/view?usp=sharing",
+resume: "resume.pdf",
   siteUrl: "https://rajprinc3.netlify.app",
 };
 
